@@ -1,0 +1,8 @@
+{
+  "name": "Viemaq na Expointer 2026",
+  "description": "Site corporativo oficial da Viemaq para a Expointer 2026, com linha completa de equipamentos pesados, retrospectiva e cadastro de brindes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
